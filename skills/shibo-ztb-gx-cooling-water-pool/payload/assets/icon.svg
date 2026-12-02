@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 折角标书页底座 -->
+  <rect x="48" y="48" width="928" height="928" rx="70" fill="#1f2d3d"/>
+  <polygon points="864,48 976,48 976,160" fill="#2b3e52"/>
+  <line x1="864" y1="48" x2="976" y2="160" stroke="#ffffff" stroke-width="3"/>
+  <!-- ① 冷却水池水体（俯视椭圆） -->
+  <ellipse cx="512" cy="640" rx="330" ry="170" fill="#f4f6f8" stroke="#d4a017" stroke-width="8"/>
+  <!-- ② 水位波纹（金色） -->
+  <path d="M250 600 q 40 -34 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0" fill="none" stroke="#d4a017" stroke-width="10"/>
+  <path d="M250 700 q 40 -34 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0" fill="none" stroke="#d4a017" stroke-width="10"/>
+  <!-- ③ 循环冷却箭头（金色圆环 + 回流箭头） -->
+  <circle cx="512" cy="372" r="108" fill="none" stroke="#d4a017" stroke-width="18"/>
+  <polygon points="488,470 536,470 512,506" fill="#d4a017"/>
+  <!-- 金色地平线 -->
+  <rect x="64" y="876" width="896" height="20" rx="10" fill="#d4a017"/>
+</svg>
